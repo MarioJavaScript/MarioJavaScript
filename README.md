@@ -76,12 +76,8 @@ Construyo software, administro servidores y me enfoco en seguridad defensiva. Fu
 <br/><br/>
 
 <table>
-<tr><td><b>VELORA</b></td><td>IA defensiva: detección de intrusos con ML y bloqueo automático</td><td><sub>en desarrollo</sub></td></tr>
 <tr><td><b>SunCity</b></td><td>Islas de calor urbano en Sonora · NASA Space Apps 2026</td><td><a href="https://suncity.2a2gcompany.com">ver</a></td></tr>
 <tr><td><b>Menubly</b></td><td>Menús digitales para restaurantes (QR / NFC)</td><td><a href="https://menubly.2a2gcompany.com">ver</a></td></tr>
-<tr><td><b>Misión Copechi</b></td><td>Juego pixel-art educativo para niños · hackathon</td><td><a href="https://github.com/MarioJavaScript/Copechi">repo</a></td></tr>
-<tr><td><b>Nexora</b></td><td>Survival cooperativo en primera persona · C++</td><td><sub>en desarrollo</sub></td></tr>
-<tr><td><b>2A2G</b></td><td>Sistemas a la medida, puntos de venta y web</td><td><a href="https://2a2gcompany.com">ver</a></td></tr>
 </table>
 
 <br/>
